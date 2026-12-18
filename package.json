@@ -1,0 +1,21 @@
+{
+  "name": "gympro-2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema local de administración de gimnasios",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test tests/*.test.js",
+    "demo": "node scripts/demo.js",
+    "backup": "node --env-file-if-exists=.env scripts/backup.js",
+    "importar": "node --env-file-if-exists=.env scripts/importar.js",
+    "start:demo": "node scripts/start-demo.js"
+  },
+  "optionalDependencies": {
+    "mssql": "^12.0.0"
+  }
+}
