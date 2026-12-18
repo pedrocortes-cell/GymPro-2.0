@@ -198,3 +198,63 @@ GymPro-2.0/
 - **.env not found**: es informativo; la configuración predeterminada usará SQLite local.
 
 Conserva GymPro original intacto hasta que la nueva versión haya sido verificada y migrada correctamente.
+
+
+## Verificación y validación del software
+
+GymPro 2.0 fue evaluado mediante pruebas funcionales,
+de interfaz gráfica, seguridad y rendimiento preliminar.
+
+### Herramientas utilizadas
+
+- Visual Studio Code.
+- OWASP ZAP 2.17.0.
+- Node.js Test Runner.
+- npm audit.
+- Git y GitHub.
+- SQLite.
+
+### Resultados de las pruebas
+
+| Indicador | Resultado |
+|---|---|
+| Pruebas automatizadas | 4 de 4 aprobadas |
+| Porcentaje de aprobación | 100 % |
+| Alertas de riesgo alto en ZAP | 0 |
+| Alertas de riesgo medio en ZAP | 0 |
+| Alertas de riesgo bajo en ZAP | 0 |
+| Alertas informativas | 3 |
+| Vulnerabilidades conocidas en dependencias | 0 |
+| Defectos identificados y corregidos | 1 |
+
+### Controles de seguridad
+
+- Autenticación de usuarios.
+- Autorización basada en roles.
+- Contraseñas protegidas mediante scrypt.
+- Consultas SQL parametrizadas.
+- Protección contra XSS y CSRF.
+- Encabezados HTTP de seguridad.
+- Validación de datos en el servidor.
+- Protección de cookies de sesión.
+- Validación estricta de Content-Type.
+
+### Ejecutar las pruebas
+
+```bash
+npm test
+```
+
+### Analizar las dependencias
+
+```bash
+npm audit
+```
+
+### Estado del proyecto
+
+Versión 2.0 funcional y validada dentro del alcance
+de las pruebas realizadas en un entorno local.
+
+Los resultados no constituyen una certificación
+de seguridad para ambientes de producción.
